@@ -13,6 +13,13 @@ book_dashboard/
 ├── app/
 │   ├── v1_basic_form.py
 │   ├── v2_sql_connection.py
+│   ├── v3_sidebar_layout.py
+│   ├── v4_database_write.py
+│   ├── v5_dashboard_metrics.py
+│   ├── v6_data_visualisation.py
+│   ├── v7_library_explorer.py
+│   ├── v8_basic_dashboard.py
+│   ├── v9_autolookup.py
 │
 ├── scripts/
 │   └── setup_database.py
